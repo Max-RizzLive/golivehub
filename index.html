@@ -24,7 +24,9 @@ header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var
 header .w{display:flex;align-items:center;justify-content:space-between;height:60px}
 header nav{display:flex;gap:22px;font-size:.92rem;color:var(--mut)}
 .logo{font-weight:800;font-size:1.2rem}
-@media(max-width:760px){header nav{display:none}}
+@media(max-width:760px){header nav{gap:14px}header nav a:not(#navf){display:none}}
+#featteaser{cursor:pointer}
+#featteaser:hover .chips span{box-shadow:0 0 18px rgba(255,211,77,.55);transition:box-shadow .3s}
 .hero .w{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
 .hero p{color:var(--mut);font-size:1.1rem}
 .hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
@@ -99,14 +101,16 @@ footer a{margin:0 10px}
 .gbtn{display:inline-block;padding:14px 34px;border-radius:12px;font-weight:800;color:#2a0a10;background:linear-gradient(90deg,#ffd34d,#ff5a36,#ffd34d);background-size:200% 100%;animation:flow 3s linear infinite;box-shadow:0 0 24px rgba(255,90,54,.55)}
 .js .fc:not(.in){opacity:0;transform:translateY(26px)}
 @media(prefers-reduced-motion:reduce){.gold,.fc,.fc::after,.ico2,.hot,.gbtn{animation:none}.js .fc:not(.in){opacity:1;transform:none}}
+[hidden]{display:none!important}
 </style>
 </head>
 <body>
 <header><div class="w">
 <a class="logo grad" href="#top">YourApp</a>
-<nav><a href="features.html">Features</a><a href="#screens">Screenshots</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></nav>
+<nav><a href="#top">Home</a><a href="#features" id="navf">Features</a><a href="#screens">Screenshots</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></nav>
 <a class="btn" href="#contact">Buy / Demo</a>
 </div></header>
+<div id="home">
 
 <!-- HERO -->
 <section class="hero" id="top"><div class="w">
@@ -123,11 +127,11 @@ footer a{margin:0 10px}
 </div></section>
 
 <!-- FEATURES -->
-<section class="feat" id="features"><div class="w">
+<section class="feat" id="featteaser"><div class="w">
 <h2><span class="gold">18 Powerful Features</span></h2>
 <p class="sub">Everything you need to run a profitable live audio and voice chat app.</p>
 <div class="chips"><span>💞 CP System</span><span>👑 SVIP &amp; VIP</span><span>🎙️ 10 / 15 / 20-seat rooms</span><span>🎲 Greedy &amp; Teen Patti</span><span>🚀 Room Rocket</span><span>🎁 Lucky Gift</span><span>🏦 Merchant &amp; Coin Sellers</span><span>💸 Easypaisa · JazzCash · USDT</span></div>
-<div style="text-align:center;margin-top:30px"><a class="gbtn" href="features.html">View all 18 features &rarr;</a></div>
+<div style="text-align:center;margin-top:30px"><a class="gbtn" href="#features">View all 18 features &rarr;</a></div>
 </div></section>
 
 <!-- SCREENSHOTS -->
@@ -198,9 +202,60 @@ footer a{margin:0 10px}
 </div>
 </div></section>
 
+</div>
+
+<div id="featpage" hidden>
+<!-- FEATURES PAGE -->
+<section class="feat" id="allfeatures"><div class="w">
+<h2><span class="gold">18 Powerful Features.<br>One Complete Platform.</span></h2>
+<p class="sub">Everything you need to run a profitable live audio and voice chat app, ready to rebrand and launch.</p>
+<div class="fg">
+<div class="fc"><div class="ft"><span class="no">01</span><span class="ico2">🔐</span></div><h3>Login &amp; Registration</h3><ul><li>Google login</li><li>Email login</li><li>Apple ID / iCloud login</li><li>Mobile number with OTP</li><li>Facebook login</li></ul></div>
+<div class="fc"><span class=hot>HOT</span><div class="ft"><span class="no">02</span><span class="ico2">💞</span></div><h3>CP (Couple Partner) System</h3><ul><li>Partnership request &amp; acceptance</li><li>CP breakup feature</li><li>Relationship day counter</li><li>CP exclusive gifts</li><li>Profile badge &amp; relationship display</li><li>History &amp; notifications</li></ul></div>
+<div class="fc"><div class="ft"><span class="no">03</span><span class="ico2">🎙️</span></div><h3>Audio Rooms</h3><ul><li>Party, Chat and Game rooms</li><li>10, 15 and 20-seat layouts</li><li>Owner &amp; moderator permissions</li><li>Seat lock, mic mute, kick &amp; ban</li><li>Announcements, member list, online status</li></ul></div>
+<div class="fc"><span class=hot>HOT</span><div class="ft"><span class="no">04</span><span class="ico2">👑</span></div><h3>SVIP Membership</h3><ul><li>Mystery Man mode</li><li>Anti-kick protection</li><li>Exclusive badge, frame &amp; entrance effects</li><li>SVIP gifts, levels &amp; room privileges</li><li>Recharge-based eligibility &amp; expiry</li></ul></div>
+<div class="fc"><div class="ft"><span class="no">05</span><span class="ico2">💎</span></div><h3>VIP Membership</h3><ul><li>Buy VIP directly with coins</li><li>Multiple VIP levels</li><li>Badges, frames &amp; entrance effects</li><li>Configurable pricing &amp; validity</li><li>Auto expiry &amp; renewal options</li></ul></div>
+<div class="fc"><div class="ft"><span class="no">06</span><span class="ico2">🪙</span></div><h3>Coin Seller Account</h3><ul><li>Dedicated coin seller account</li><li>Balance &amp; transaction history</li><li>Recharge &amp; distribution</li><li>Configurable selling rates</li><li>Commission &amp; settlement</li></ul></div>
+<div class="fc"><div class="ft"><span class="no">07</span><span class="ico2">🏦</span></div><h3>Merchant Account</h3><ul><li>One merchant manages many coin sellers</li><li>Assign seller balances &amp; limits</li><li>Monitor sales &amp; recharge volume</li><li>Commission &amp; reconciliation</li><li>Role permissions &amp; audit logs</li></ul></div>
+<div class="fc"><div class="ft"><span class="no">08</span><span class="ico2">💰</span></div><h3>Coins &amp; Diamonds Economy</h3><ul><li>User coin wallet &amp; host diamond wallet</li><li>Coin ⇄ diamond conversion</li><li>Admin-controlled exchange ratios</li><li>Transaction history</li><li>Fraud prevention &amp; logs</li></ul></div>
+<div class="fc"><div class="ft"><span class="no">09</span><span class="ico2">💸</span></div><h3>Withdrawal System</h3><ul><li>Easypaisa, JazzCash, bank transfer</li><li>Paytm, USDT, Google Pay</li><li>Limits, fees &amp; configurable rates</li><li>Automatic &amp; manual processing</li><li>KYC, tracking &amp; audit logs</li></ul></div>
+<div class="fc"><div class="ft"><span class="no">10</span><span class="ico2">📲</span></div><h3>Room Minimization</h3><ul><li>Minimize a room and keep browsing</li><li>Floating mini-player</li><li>Restore without disconnecting</li><li>Audio keeps playing</li></ul></div>
+<div class="fc"><div class="ft"><span class="no">11</span><span class="ico2">🛡️</span></div><h3>Block &amp; Safety</h3><ul><li>Block and unblock users</li><li>Stop unwanted private messages</li><li>Report users, messages &amp; rooms</li><li>Admin moderation &amp; restrictions</li></ul></div>
+<div class="fc"><div class="ft"><span class="no">12</span><span class="ico2">🎨</span></div><h3>Room Cover &amp; Customization</h3><ul><li>Upload or choose a room cover</li><li>Custom name &amp; description</li><li>Category, tags &amp; room ID</li><li>Animated covers for eligible levels</li></ul></div>
+<div class="fc"><span class=hot>HOT</span><div class="ft"><span class="no">13</span><span class="ico2">🎲</span></div><h3>In-App Games</h3><ul><li>Greedy and Teen Patti</li><li>Launch inside the room</li><li>Game history &amp; results</li><li>Configurable settings &amp; access control</li><li>Game gifts &amp; animations</li></ul></div>
+<div class="fc"><span class=hot>HOT</span><div class="ft"><span class="no">14</span><span class="ico2">🚀</span></div><h3>Built-In Room Rocket</h3><ul><li>Rocket launch animations</li><li>Coin-based activation</li><li>Room-wide visual effects</li><li>Configurable pricing &amp; rewards</li><li>Launch history &amp; usage limits</li></ul></div>
+<div class="fc"><span class=hot>HOT</span><div class="ft"><span class="no">15</span><span class="ico2">🎁</span></div><h3>Lucky Gift System</h3><ul><li>Coin-based gift participation</li><li>Configurable values &amp; probabilities</li><li>Reward distribution</li><li>Gift-opening animations</li><li>Admin-controlled settings &amp; history</li></ul></div>
+<div class="fc"><div class="ft"><span class="no">16</span><span class="ico2">📸</span></div><h3>Moments Section</h3><ul><li>Photos, videos &amp; text posts</li><li>Likes, comments, share &amp; follow</li><li>Activity feeds &amp; profiles</li><li>Privacy controls</li><li>Report &amp; moderation tools</li></ul></div>
+<div class="fc"><div class="ft"><span class="no">17</span><span class="ico2">💬</span></div><h3>In-App Chat</h3><ul><li>One-to-one private messaging</li><li>Text &amp; media messages</li><li>Send gifts through chat</li><li>Online status &amp; read receipts</li><li>Notifications, block &amp; report</li></ul></div>
+<div class="fc"><div class="ft"><span class="no">18</span><span class="ico2">🧰</span></div><h3>Admin &amp; Backend</h3><ul><li>Manage users, hosts, agencies, merchants, sellers</li><li>Configure VIP, SVIP, gifts, rocket &amp; rates</li><li>Room, game, withdrawal &amp; payment management</li><li>Financial reports &amp; fraud controls</li><li>Role-based access, daily/weekly/monthly analytics</li></ul></div>
+</div>
+<h3 class="bh"><span class="gold">Built for scale</span></h3>
+<div class="chips"><span>Android &amp; iOS</span><span>Scalable real-time audio</span><span>Secure auth &amp; wallets</span><span>Payment gateway integrations</span><span>Push notifications</span><span>Backup &amp; recovery</span><span>Multi-country &amp; multi-currency</span><span>Localization &amp; languages</span></div>
+<div style="text-align:center;margin-top:36px"><a class="gbtn" href="#pricing">See pricing</a> &nbsp; <a class="gbtn" href="#contact">Request live demo</a></div>
+</div></section>
+</div>
+
 <footer><div class="w">
 <div><a href="#">License Agreement</a><a href="#">Terms</a><a href="#">Privacy Policy</a><a href="#">Refund Policy</a></div>
 <p>© 2026 YourApp. All rights reserved.</p>
 </div></footer>
+<script>
+(function(){
+var hm=document.getElementById('home'),fp=document.getElementById('featpage'),nf=document.getElementById('navf'),t0=document.title;
+var c=document.querySelectorAll('.fc');c.forEach(function(e,i){e.style.setProperty('--i',i)});
+var o=null;
+if('IntersectionObserver' in window){document.documentElement.classList.add('js');
+o=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');o.unobserve(x.target)}})},{threshold:.1});
+c.forEach(function(e){o.observe(e)});}
+function route(){var h=location.hash.slice(1);
+if(h==='features'){hm.hidden=true;fp.hidden=false;nf.style.color='var(--tx)';document.title='All Features – '+t0;window.scrollTo(0,0);}
+else{fp.hidden=true;hm.hidden=false;nf.style.color='';document.title=t0;var t=h&&document.getElementById(h);if(t){t.scrollIntoView()}else{window.scrollTo(0,0)}}}
+var ts=document.getElementById('featteaser');
+if(ts){ts.setAttribute('role','link');ts.setAttribute('tabindex','0');
+ts.addEventListener('click',function(e){if(e.target.closest('a'))return;location.hash='features'});
+ts.addEventListener('keydown',function(e){if(e.key==='Enter'){location.hash='features'}});}
+window.addEventListener('hashchange',route);route();
+})();
+</script>
 </body>
 </html>
