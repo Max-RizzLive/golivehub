@@ -202,10 +202,14 @@ footer .co{margin-top:6px}
 .gd-h{text-align:center;margin:0 0 6px;font-size:clamp(1.6rem,3.2vw,2.3rem);font-weight:800;letter-spacing:-.01em}
 .gd-sub{text-align:center;color:#b9b0dc;margin:0 auto 28px;max-width:640px;line-height:1.5}
 .gd-grid{display:grid;grid-template-columns:240px 340px 1fr;gap:28px;align-items:start}
-@media(max-width:980px){.gd-grid{grid-template-columns:1fr}.gd-side{order:2}.gd-phonecol{order:1}.gd-info{order:3}}
+@media(max-width:980px){.gd-grid{grid-template-columns:minmax(0,1fr);gap:22px}.gd-side{order:2}.gd-phonecol{order:1}.gd-info{order:3}}
+.gd-grid>*{min-width:0}
+.gd-wrap,.gd-wrap *{box-sizing:border-box}
+.gd-wrap{overflow-x:hidden}
+@media(max-width:560px){.gd-wrap{padding:40px 12px}.gd-sub{font-size:.92rem}.gd-chip{padding:8px 11px;font-size:.86rem}.gd-phone{width:min(300px,82vw);border-radius:38px;padding:8px}.gd-screen{border-radius:31px}.gd-cta{width:100%;justify-content:center;text-align:center}.gd-tabs{flex-wrap:wrap}.gd-lscreen{padding:6px}.gd-lbase{height:10px}}
 .gd-side h4,.gd-info h4{margin:0 0 10px;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:#a79bd6}
 .gd-list{display:flex;flex-direction:column;gap:6px}
-@media(max-width:980px){.gd-list{flex-direction:row;overflow-x:auto;padding-bottom:6px;scrollbar-width:thin}}
+@media(max-width:980px){.gd-list{flex-direction:row;overflow-x:auto;padding-bottom:6px;scrollbar-width:thin;-webkit-overflow-scrolling:touch;max-width:100%}}
 .gd-chip{all:unset;cursor:pointer;display:flex;align-items:center;gap:10px;padding:9px 12px;border-radius:12px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);font-size:.92rem;white-space:nowrap;transition:.15s}
 .gd-chip:hover{background:rgba(168,85,247,.14)}
 .gd-chip[aria-current="true"]{background:linear-gradient(90deg,rgba(168,85,247,.35),rgba(236,72,153,.25));border-color:rgba(236,72,153,.55)}
@@ -317,6 +321,7 @@ scr.classList.add('gd-hint');setTimeout(()=>{if(hb.getAttribute('aria-pressed')=
 })();
 </script>
 </section>
+
 
 <section><div class="w">
 <h2>Technology stack</h2>
